@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://y1dutlo5t6sv"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_sh265"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4flbx"]
+albedo_color = Color(0.40392157, 1, 0.47058824, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_onrkg"]
+material = SubResource("StandardMaterial3D_4flbx")
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sh265"]
+
+[sub_resource type="Sky" id="Sky_4flbx"]
+sky_material = SubResource("ProceduralSkyMaterial_sh265")
+
+[sub_resource type="Environment" id="Environment_onrkg"]
+background_mode = 2
+sky = SubResource("Sky_4flbx")
+
+[node name="player" type="CharacterBody3D" unique_id=421152466]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=413970307]
+shape = SubResource("SphereShape3D_sh265")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1478483489]
+mesh = SubResource("SphereMesh_onrkg")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=840102549]
+transform = Transform3D(1, 0, 0, 0, 0.98480785, 0.17364821, 0, -0.17364821, 0.98480785, 0, 0.96903825, 2.4311762)
+environment = SubResource("Environment_onrkg")

@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bj4cjfqqqpido"]
+
+[ext_resource type="PackedScene" uid="uid://dc25uq817iuee" path="res://floor.tscn" id="1_fnyhn"]
+[ext_resource type="PackedScene" uid="uid://ckdskk10dfed0" path="res://pill.tscn" id="2_7m365"]
+[ext_resource type="PackedScene" uid="uid://y1dutlo5t6sv" path="res://player.tscn" id="3_7m365"]
+[ext_resource type="PackedScene" uid="uid://ccqum2i18t0vm" path="res://ramp.tscn" id="4_mne6x"]
+[ext_resource type="PackedScene" uid="uid://cwngr2jhfj1a8" path="res://platform.tscn" id="5_j4ciw"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mne6x"]
+
+[sub_resource type="Sky" id="Sky_j4ciw"]
+sky_material = SubResource("ProceduralSkyMaterial_mne6x")
+
+[sub_resource type="Environment" id="Environment_5jff8"]
+background_mode = 2
+sky = SubResource("Sky_j4ciw")
+
+[node name="Node3D" type="Node3D" unique_id=1613693878]
+
+[node name="CSGBox3D" parent="." unique_id=1161159722 instance=ExtResource("1_fnyhn")]
+
+[node name="Pill" parent="." unique_id=575604917 instance=ExtResource("2_7m365")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.919049, 4.0686007, -4.6486845)
+
+[node name="player" parent="." unique_id=421152466 instance=ExtResource("3_7m365")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.029, 5.7494593, 3.346)
+
+[node name="Node3D" parent="." unique_id=1144059112 instance=ExtResource("4_mne6x")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.6196408, 0.9812707, -2.361906)
+
+[node name="Node3D2" parent="." unique_id=720030668 instance=ExtResource("5_j4ciw")]
+transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, -4.3624053, 1.466821, -2.356175)
+
+[node name="Node3D3" parent="." unique_id=1275723557 instance=ExtResource("4_mne6x")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.89937, 0.9812707, 6.131983)
+
+[node name="Node3D4" parent="." unique_id=605981065 instance=ExtResource("5_j4ciw")]
+transform = Transform3D(4.371139e-08, -3.821371e-15, -1, -8.742278e-08, -1, 0, -1, 8.742278e-08, -4.371139e-08, -9.905102, 1.466821, -0.8500633)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=984253211]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 12.6085, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=15699888]
+environment = SubResource("Environment_5jff8")

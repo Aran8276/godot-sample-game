@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dc25uq817iuee"]
+
+[ext_resource type="Material" uid="uid://urkcmw1claub" path="res://floor_mat.tres" id="1_oj3tl"]
+
+[node name="flooh" type="CSGBox3D" unique_id=1161159722]
+transform = Transform3D(1, 0, 0, 0, 0.18, 0, 0, 0, 1, 0, 0, 0)
+size = Vector3(40.7381, 1, 27.65622)
+material = ExtResource("1_oj3tl")

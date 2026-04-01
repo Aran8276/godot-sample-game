@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ckdskk10dfed0"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fb0ov"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fb0ov"]
+albedo_color = Color(0.8833131, 0, 0.2561294, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_ejlko"]
+material = SubResource("StandardMaterial3D_fb0ov")
+
+[node name="Pill" type="RigidBody3D" unique_id=1257942445]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=120169622]
+shape = SubResource("CapsuleShape3D_fb0ov")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=895576716]
+mesh = SubResource("CapsuleMesh_ejlko")
